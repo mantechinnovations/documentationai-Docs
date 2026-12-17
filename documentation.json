@@ -116,9 +116,15 @@
         "product": "Artlistly AI Generations",
         "pages": [
           {
-            "title": "Pastel Color Images",
-            "path": "pastel-color-images",
-            "icon": "tabler:access-point"
+            "group": "Clipart",
+            "pages": [
+              {
+                "title": "Pastel Color Images",
+                "path": "pastel-color-images",
+                "icon": "tabler:access-point"
+              }
+            ],
+            "icon": "fa-brands:500px"
           }
         ],
         "icon": "fa-brands:a11y-project"
