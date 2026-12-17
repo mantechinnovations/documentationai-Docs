@@ -111,6 +111,22 @@
             ]
           }
         ]
+      },
+      {
+        "product": "Artlistly AI Generations",
+        "pages": [
+          {
+            "group": "Generating Clipart Images",
+            "pages": [
+              {
+                "title": "Preety Prompt Builder",
+                "path": "preety-prompt-builder"
+              }
+            ],
+            "icon": "tabler:activity"
+          }
+        ],
+        "icon": "fa-brands:a11y-project"
       }
     ]
   },
