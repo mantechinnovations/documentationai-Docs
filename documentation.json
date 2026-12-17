@@ -116,14 +116,9 @@
         "product": "Artlistly AI Generations",
         "pages": [
           {
-            "group": "Generating Clipart Images",
-            "pages": [
-              {
-                "title": "Preety Prompt Builder",
-                "path": "preety-prompt-builder"
-              }
-            ],
-            "icon": "tabler:activity"
+            "title": "Pastel Color Images",
+            "path": "pastel-color-images",
+            "icon": "tabler:access-point"
           }
         ],
         "icon": "fa-brands:a11y-project"
