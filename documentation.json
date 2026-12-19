@@ -125,6 +125,10 @@
               {
                 "title": "Hand-painted watercolor",
                 "path": "how-to-create-image"
+              },
+              {
+                "title": "Clipart Workflow",
+                "path": "clipart-workflow"
               }
             ],
             "icon": "fa-brands:500px"
