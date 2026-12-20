@@ -127,8 +127,21 @@
                 "path": "how-to-create-image"
               },
               {
-                "title": "Clipart Workflow",
+                "title": "Clipart Workflow - Artistly.ai",
                 "path": "clipart-workflow"
+              },
+              {
+                "group": "Artistly AI - Clipart Tool",
+                "pages": [
+                  {
+                    "title": "The Tool Creation Process",
+                    "path": "the-tool-creation-process"
+                  },
+                  {
+                    "title": "Tool Usage",
+                    "path": "tool-usage"
+                  }
+                ]
               }
             ],
             "icon": "fa-brands:500px"
